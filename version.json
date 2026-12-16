@@ -1,6 +1,6 @@
 ﻿{
     "mandatory":  true,
     "zip_url":  "https://raw.githubusercontent.com/Aizokk/aizo-worker-updates/main/Aizo_IT_Systems_Compiled_Installer.zip",
-    "sha256":  "6BA7F09FF48A65A0B32ED3924E71CCEAD246CECFFEB08357DB6B243B5B2DC9E5",
-    "version":  "1.1.2"
+    "sha256":  "33B259E4AA28BEAEB8DB9FB71DD8F2B79B096E0A5EDCD6C155FAC9341F00388E",
+    "version":  "1.1.3"
 }
